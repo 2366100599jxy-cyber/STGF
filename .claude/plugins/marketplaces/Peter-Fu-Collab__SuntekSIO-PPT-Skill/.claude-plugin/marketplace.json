@@ -1,0 +1,10 @@
+{
+  "name": "suntek-sio-skills",
+  "description": "SunTek SIO team skills: monthly industry reports (dark tech style) and investment banking pitchbook style presentations",
+  "plugins": [
+    {
+      "name": "sio-skills",
+      "skills": ["skills/sio-report", "skills/ib-pptx"]
+    }
+  ]
+}

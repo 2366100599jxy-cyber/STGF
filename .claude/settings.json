@@ -1,0 +1,15 @@
+{
+  "plugins": {
+    "marketplaces": [
+      {
+        "source": "Peter-Fu-Collab/SuntekSIO-PPT-Skill",
+        "localPath": "plugins/marketplaces/Peter-Fu-Collab__SuntekSIO-PPT-Skill",
+        "installedAt": "2026-04-02T00:00:00.000Z",
+        "skills": [
+          "skills/sio-report",
+          "skills/ib-pptx"
+        ]
+      }
+    ]
+  }
+}

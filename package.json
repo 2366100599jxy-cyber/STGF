@@ -1,0 +1,8 @@
+{
+  "name": "stgf",
+  "version": "1.0.0",
+  "description": "STGF project with SunTek SIO Claude Code skills",
+  "dependencies": {
+    "pptxgenjs": "^3.12.0"
+  }
+}
